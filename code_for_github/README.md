@@ -1,4 +1,4 @@
-# DCCF
+# RCIMVC
 Shudong Hou, Xiaopeng Cheng, Jiacheng Ma, FengChen, Rarity-Guided Contrastive Learning for
 Imbalanced Multi-view Clustering. (PyTorch Code).
 
