@@ -41,11 +41,11 @@ To train a new model, run:
 
 ## Comparison with the State-of-the-Art
 <div align=center>TABLE III: Experimental results on BDGP, COIL20, Scene15, Handwirtten, Fashion with R = 0.1.</div>
-<div align=center><img src="../fig/Table2.png" width = "50%" height="50%"></div>
+<div align=center><img src="./RCIMVC/fig/Table2.png" width = "50%" height="50%"></div>
 
 <div align=center>TABLE IV: Experimental results on BDGP, COIL20, Scene15, Handwirtten, Fashion with R = 0.5.</div>
-<div align=center><img src="../fig/Table3.png" width = "50%" height="50%"></div>
+<div align=center><img src="./RCIMVC/fig/Table3.png" width = "50%" height="50%"></div>
 
 <div align=center>TABLE V: Experimental results on BDGP, COIL20, Scene15, Handwirtten, Fashion with R = 0.9.</div>
-<div align=center><img src="../fig/Table4.png" width = "50%" height="50%"></div>
+<div align=center><img src="./RCIMVC/fig/Table4.png" width = "50%" height="50%"></div>
 
