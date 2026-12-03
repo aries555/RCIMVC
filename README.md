@@ -23,7 +23,7 @@ existing methods under different imbalance ratios, validating the effectiveness 
 the proposed strategies.
 
 ## Framework
-<img src="../fig/framework.png" width = "100%" height="50%">
+<img src="./RCIMVC/fig/framework.png" width = "100%" height="50%">
 
 The framework of the proposed method. View-specific autoencoders extract the latent features Z<sup>v</sup>, from which high-level features H<sup>v</sup> and semantic assignments Q<sup>v</sup> are learned for instance-level and frequency-aware cluster-level contrastive learning. Guided by rarity weights derived from pseudo-label cluster frequencies, the RVF module adaptively fuses the high-level features from all views into the consensus representation H<sup>c</sup>. Its clustering prediction P is aligned with each Q<sup>v</sup> via KL divergence, yielding an imbalance-robust clustering structure.
 
