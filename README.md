@@ -33,6 +33,9 @@ The framework of the proposed method. View-specific autoencoders extract the lat
 - numpy
 - scikit-learn
 
+## Datasets
+The used datasets could be downloaded from baidu  (链接: https://pan.baidu.com/s/12hL3Z5Ngoo__3bBr3R0Bhw?pwd=daai 提取码: daai ).
+
 ## Training
 
 ### 1. Prepare the Data
