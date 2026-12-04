@@ -39,6 +39,9 @@ To train a new model, run:
 
    python main.py
 
+## Datasets
+The used datasets could be downloaded from baidu  (链接: https://pan.baidu.com/s/1wS88ZsinLUYgocVbEZp0fg 提取码: kt19 ).
+
 ## Comparison with the State-of-the-Art
 <div align=center>TABLE III: Experimental results on BDGP, COIL20, Scene15, Handwirtten, Fashion with R = 0.1.</div>
 <div align=center><img src="./RCIMVC/fig/Table2.png" width = "50%" height="50%"></div>
